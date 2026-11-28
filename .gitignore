@@ -4,4 +4,8 @@ __MACOSX/
 **/__pycache__/
 *.pyc
 .env
+.env.local
 local_skills_agent_上传.zip
+local_skills_agent/output/
+local_skills_agent/chat_log_*.json
+.workbuddy/
